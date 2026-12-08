@@ -1,6 +1,8 @@
 # CCNA class chat links
 
-Class 1, 2, 3 aur 5 ki original chat (.txt) files se nikale gaye links. Waqt recording ke shuru se hai.
+
+These links come from the original chat logs for Classes 1, 2, 3, and 5. Each timestamp is measured from the start of the class recording.
+
 
 | Class | Chat timestamp | Link |
 | --- | --- | --- |
@@ -10,3 +12,4 @@ Class 1, 2, 3 aur 5 ki original chat (.txt) files se nikale gaye links. Waqt rec
 | 5 | 01:09:19, 01:10:53 | [Wireless Network Watcher](https://www.nirsoft.net/utils/wireless_network_watcher.html) |
 | 5 | 01:18:22 | [Submarine Cable Map](https://www.submarinecablemap.com/) |
 | 5 | 01:49:29 | [Technical Viewpoint — YouTube playlists](https://www.youtube.com/@technicalviewpoint1903/playlists) |
+
