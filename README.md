@@ -1,28 +1,44 @@
 # CCNA class notes
-Roman Urdu revision notes. Classes 1, 2 aur 3 ke liye source saved class chat hai. Class 5 ke liye chat aur automatic captions dono use hue hain. Timestamps recording ke shuru se hain.
+
+The notes for Classes 1, 2, and 3 draw on the saved class chats. The Class 5 notes also draw on the automatic captions. Timestamps show elapsed time from the start of each recording.
+
+[Links shared in class chats](Chat-Links.md) · [Download the class recordings](https://github.com/muhammadsaqlain-tech/CCNA/releases/tag/classes-2026-12)
 
 ## Class 1 — Orientation · 24 November 2026
-- **17:49** — Students ne CCNA ke baad jobs ke bare mein poocha. Network administrator rozana connectivity, device configuration aur monitoring sambhalta hai. Network engineer network design aur implementation par bhi kaam karta hai.
-- **31:08** — Certification renewal ka sawal utha. **1:22:21** par exam outline change hone ka sawal bhi aaya. Chat mein in sawalon ka verified jawab maujood nahi hai.
-- **Class link · 26:16** — [WhatsApp group invite](https://chat.whatsapp.com/LaAxCMLtrDYEUbXfyI3vii).
+
+- **17:49 — Careers.** Students asked about jobs after the CCNA. A network administrator monitors connectivity and configures devices. A network engineer also designs and implements networks.
+- **31:08 and 1:22:21 — Certification.** Students asked about certification renewal and possible changes to the exam outline. Both questions were left open in the saved chat.
+- **26:16 — Class link.** [WhatsApp group invitation](https://chat.whatsapp.com/LaAxCMLtrDYEUbXfyI3vii)
 
 ## Class 2 — Introduction to networks · 26 November 2026
-- **09:21** — Cisco Networking Academy enrollment par sawal aaya. Pichhli recordings ke liye chat mein Saylani LMS ka Classroom section bataya gaya.
-- **56:57–1:06:08** — Internet par door ke networks bhi physical links se judte hain. Submarine fiber cables samandar ke neeche data le jati hain. Landing station par submarine cable zameeni network se milti hai.
-- **Map exercise** — [Submarine Cable Map](https://www.submarinecablemap.com/) kholo. Pakistan ke paas koi landing point chuno, ek cable select karo aur dekho woh kin landing points ko jorti hai. Actual internet traffic ka route alag ho sakta hai.
 
-## Class 3 — Networking quiz aur Packet Tracer · 1 December 2026
-- **18:18** — Packet Tracer download par sawal aaya. Practice ke liye do PCs ek switch se joro. PCs ko 192.168.1.10/24 aur 192.168.1.11/24 do. Pehle PC se doosre ko ping karo.
-- **22:38–25:41** — OSI Layer 2 par data ki unit **frame** hai. Switch destination MAC address se frame forward karta hai. Layer 3 par router IP packet forward karta hai. Layer 4 par TCP reliable delivery aur retransmission deta hai.
-- **26:59 aur 43:09 — /26 example**. Address 192.168.10.130/26 diya hai. (1) Host bits = 32 − 26 = 6. (2) Har subnet mein 2⁶ = 64 addresses. (3) Last octet mein blocks 0, 64, 128 aur 192 se shuru hote hain. (4) 130 ka block 128–191 hai. (5) Network 192.168.10.128 aur broadcast 192.168.10.191 hai. Usable range **192.168.10.129–192.168.10.190**, kul **62 hosts**.
-- **36:41–41:46** — Cisco IOS par `copy running-config startup-config` current configuration save karta hai. ARP local IPv4 next hop ka MAC address maloom karta hai. Classic STP ke learning state mein switch MAC addresses seekhta hai aur user frames ki forwarding abhi band rehti hai.
-- **59:08–1:04:46** — DHCP client ko IP settings deta hai (UDP server port 67, client port 68). Cisco IOS par `show ip route` IPv4 routing table dikhata hai.
-- **Class link · 07:12** — [WhatsApp group invite](https://chat.whatsapp.com/JbPM8d5bBC4D4xPR0Ncqgm).
+- **09:21 — Course access.** A student asked about Cisco Networking Academy enrollment. For previous recordings, the chat directed students to the Classroom section of the Saylani learning platform.
+- **56:57–1:06:08 — How distant networks connect.** Submarine fiber-optic cables carry data across oceans. At a cable landing station, a submarine cable connects to a network on land.
+- **Map exercise.** Choose a landing point near Pakistan, select a cable, and trace it to the other landing points it connects. The route taken by a particular internet connection may differ. [Submarine Cable Map](https://www.submarinecablemap.com/)
 
-## Class 5 — Message delivery aur network performance · 8 December 2026
-- **Unicast, multicast, broadcast** — Ek PC se ek printer ko data bhejna unicast hai. Ek selected receiver group ko stream bhejna multicast hai. Local IPv4 network mein sab devices ko ARP request bhejna broadcast ki misaal hai.
-- **Half aur full duplex** — Walkie-talkie mein dono taraf baat ho sakti hai magar ek waqt mein ek taraf se. Full-duplex Ethernet link mein dono endpoints ek saath send aur receive kar sakte hain.
-- **Load balancing aur failover** — Do internet links hon to load balancing traffic dono par baant sakti hai. Failover mein pehla link down ho to doosra traffic sambhalta hai. Dono features alag configure ho sakte hain.
-- **DHCP reservation** — Printer ke liye DHCP server par uski pehchan (aksar MAC address) ke saath IP reserve karo. Lease renew karne par server us printer ko reserved IP offer karta hai.
-- **Latency aur QoS** — Latency data pohanchne ki deri hai. Video call mein delay mehsoos ho sakta hai chahe bandwidth achhi ho. Congestion ke waqt QoS voice traffic ko priority de sakti hai.
-- **Class links** — [Wireless Network Watcher · 1:09:19](https://www.nirsoft.net/utils/wireless_network_watcher.html), [Submarine Cable Map · 1:18:22](https://www.submarinecablemap.com/), [Technical Viewpoint playlists · 1:49:29](https://www.youtube.com/@technicalviewpoint1903/playlists).
+## Class 3 — Networking quiz and Packet Tracer · 1 December 2026
+
+- **18:18 — Packet Tracer practice.** A student asked how to download Packet Tracer. To practice local connectivity, connect two PCs to one switch. Assign them 192.168.1.10/24 and 192.168.1.11/24. On the first PC, run `ping 192.168.1.11` to test whether the second PC responds.
+- **22:38–25:41 — OSI layers.** At Layer 2, a switch forwards an Ethernet frame using its destination MAC address. At Layer 3, a router forwards an IP packet. At Layer 4, TCP provides reliable delivery and retransmits missing data.
+- **36:41–41:46 — Switching and configuration.** On Cisco IOS, `copy running-config startup-config` saves the active configuration for the next startup. ARP finds the MAC address of a local IPv4 next hop. In classic Spanning Tree Protocol (STP), a port in the learning state learns MAC addresses before it starts forwarding user frames.
+- **59:08–1:04:46 — DHCP and routing.** DHCP supplies IP settings to clients. The server uses UDP port 67 and the client uses UDP port 68. On Cisco IOS, `show ip route` displays the IPv4 routing table.
+- **07:12 — Class link.** [WhatsApp group invitation](https://chat.whatsapp.com/JbPM8d5bBC4D4xPR0Ncqgm)
+
+### Worked example · 26:59 and 43:09
+
+What is the usable host range for **192.168.10.130/26**?
+
+1. IPv4 addresses have 32 bits. A /26 prefix leaves 32 − 26 = **6 host bits**.
+2. Six host bits give 2⁶ = **64 addresses per subnet**.
+3. Count in blocks of 64 in the last octet. The blocks start at **0, 64, 128, and 192**.
+4. The last octet, **130**, falls in **128–191**. The network address is **192.168.10.128** and the broadcast address is **192.168.10.191**.
+5. Exclude those two addresses. The usable range is **192.168.10.129–192.168.10.190**, giving **62 host addresses**.
+
+## Class 5 — Message delivery and network performance · 8 December 2026
+
+- **Unicast, multicast, and broadcast.** A PC sending data to one printer is an example of unicast. A stream sent to a selected group uses multicast. An ARP request sent to all devices in a local Ethernet broadcast domain is an example of broadcast.
+- **Half-duplex and full-duplex.** Two people using walkie-talkies take turns transmitting. That illustrates half-duplex communication. On a full-duplex Ethernet link, both endpoints can send and receive at the same time.
+- **Load balancing and failover.** With two internet links, load balancing can distribute traffic across both. Failover lets the second link take over when the first fails. The two features can be configured independently.
+- **DHCP reservation.** To give a printer a consistent IP address, reserve an address on the DHCP server using the printer’s identifier, often its MAC address. The server can then assign the reserved address when the printer requests a lease.
+- **Latency and quality of service (QoS).** Latency is the time data takes to reach its destination. A video call can have a noticeable delay even on a high-bandwidth link. During congestion, QoS can give voice traffic priority.
+- **Class links.** [Wireless Network Watcher · 1:09:19](https://www.nirsoft.net/utils/wireless_network_watcher.html) · [Submarine Cable Map · 1:18:22](https://www.submarinecablemap.com/) · [Technical Viewpoint playlists · 1:49:29](https://www.youtube.com/@technicalviewpoint1903/playlists)
