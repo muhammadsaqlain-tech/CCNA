@@ -42,3 +42,18 @@ What is the usable host range for **192.168.10.130/26**?
 - **DHCP reservation.** To give a printer a consistent IP address, reserve an address on the DHCP server using the printer’s identifier, often its MAC address. The server can then assign the reserved address when the printer requests a lease.
 - **Latency and quality of service (QoS).** Latency is the time data takes to reach its destination. A video call can have a noticeable delay even on a high-bandwidth link. During congestion, QoS can give voice traffic priority.
 - **Class links.** [Wireless Network Watcher · 1:09:19](https://www.nirsoft.net/utils/wireless_network_watcher.html) · [Submarine Cable Map · 1:18:22](https://www.submarinecablemap.com/) · [Technical Viewpoint playlists · 1:49:29](https://www.youtube.com/@technicalviewpoint1903/playlists)
+
+
+## Class 6 — Network types and Ethernet switching · 10 December 2026
+
+- **20:53–26:49 — Packet Tracer setup.** The class shared the [Cisco lab downloads](https://www.netacad.com/resources/lab-downloads?courseLang=en-US) at 23:13 and [Packet Tracer resources](https://www.netacad.com/resources/lab/cisco-packet-tracer-resources?courseLang=en-US) at 24:54.
+- **Network types.** Two PCs sharing files directly are peers. A PC requesting files from a dedicated server is a client. A LAN can connect devices within one office, while a WAN can connect offices across different cities.
+- **1:43:05–1:45:40 — Broadcasts and ports.** A switch forwards an Ethernet broadcast through the other forwarding ports in the same VLAN. Fa0/1 and Fa0/2 are two separate FastEthernet interfaces.
+
+### Packet Tracer practice · Follow a frame
+
+1. Connect PC A to switch port Fa0/1 and PC B to Fa0/2 in the same VLAN. Give A the address 192.168.1.10/24 and B the address 192.168.1.11/24.
+2. In Simulation mode, select ARP and ICMP. From A, run `ping 192.168.1.11`. Step through the first ARP request.
+3. The switch learns A’s source MAC address on Fa0/1. The request has a broadcast destination and reaches B through Fa0/2.
+4. B replies. The switch learns B’s MAC address on Fa0/2 and forwards the reply to A on Fa0/1. Run `show mac address-table dynamic` on the switch to verify both entries.
+5. Follow the ICMP echo request. Match its destination MAC address to the table entry for Fa0/2.
