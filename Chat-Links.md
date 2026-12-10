@@ -1,7 +1,7 @@
 # CCNA class chat links
 
 
-These links come from the original chat logs for Classes 1, 2, 3, and 5. Each timestamp is measured from the start of the class recording.
+These links come from the original chat logs for Classes 1, 2, 3, 5, and 6. Each timestamp is measured from the start of the class recording.
 
 
 | Class | Chat timestamp | Link |
@@ -12,4 +12,5 @@ These links come from the original chat logs for Classes 1, 2, 3, and 5. Each ti
 | 5 | 01:09:19, 01:10:53 | [Wireless Network Watcher](https://www.nirsoft.net/utils/wireless_network_watcher.html) |
 | 5 | 01:18:22 | [Submarine Cable Map](https://www.submarinecablemap.com/) |
 | 5 | 01:49:29 | [Technical Viewpoint — YouTube playlists](https://www.youtube.com/@technicalviewpoint1903/playlists) |
-
+| 6 | 00:23:13 | [Cisco lab downloads](https://www.netacad.com/resources/lab-downloads?courseLang=en-US) |
+| 6 | 00:24:54 | [Cisco Packet Tracer resources](https://www.netacad.com/resources/lab/cisco-packet-tracer-resources?courseLang=en-US) |
