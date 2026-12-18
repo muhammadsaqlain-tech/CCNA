@@ -1,6 +1,6 @@
 # CCNA class notes
 
-The notes for Classes 1, 2, and 3 draw on the saved class chats. The Class 5 notes also draw on the automatic captions. Timestamps show elapsed time from the start of each recording.
+The notes for Classes 1, 2, and 3 draw on the saved class chats. The Class 5 notes also draw on automatic captions. The notes for Classes 7 and 8 use the saved chats and automatic transcripts. Timestamps show elapsed time from the start of each recording.
 
 [Links shared in class chats](Chat-Links.md) · [Download the class recordings](https://github.com/muhammadsaqlain-tech/CCNA/releases/tag/classes-2026-12)
 
@@ -57,3 +57,37 @@ What is the usable host range for **192.168.10.130/26**?
 3. The switch learns A’s source MAC address on Fa0/1. The request has a broadcast destination and reaches B through Fa0/2.
 4. B replies. The switch learns B’s MAC address on Fa0/2 and forwards the reply to A on Fa0/1. Run `show mac address-table dynamic` on the switch to verify both entries.
 5. Follow the ICMP echo request. Match its destination MAC address to the table entry for Fa0/2.
+
+## Class 7 — Packet Tracer workspaces and router setup · 15 December 2026
+
+- **08:41–15:32 — Getting started.** The class shared a [Networking Academy account walkthrough](https://www.youtube.com/watch?v=GCdFpU89aGI) and [Cisco Packet Tracer resources](https://www.netacad.com/resources/lab/cisco-packet-tracer-resources?courseLang=en-US).
+- **37:34–40:09 — Traffic direction.** From a PC’s perspective, a connection it starts to a server is outbound. A connection another device starts to a service on the PC is inbound.
+- **1:05:58–1:14:33 — Logical and Physical views.** Use Logical view to see how devices connect. Switch to Physical view to find the branch office wiring closet and locate the switch in its rack.
+
+### Packet Tracer practice · Name the backup router
+
+1. **1:14:19** — Connect PC1’s FastEthernet0 interface to a free FastEthernet port on the branch switch.
+2. **1:16:34–1:18:49** — Place the backup router in the rack. Connect the laptop to the router’s USB console port.
+3. **1:20:26–1:21:24** — Power on the router and open **Desktop → Terminal** on the laptop. If the initial configuration dialog appears, answer `no`. At the router prompt, enter the following commands.
+
+```text
+enable
+configure terminal
+hostname Branch-Backup
+end
+```
+
+The prompt should now read `Branch-Backup#`. To keep the name after a restart, run `copy running-config startup-config`.
+
+## Class 8 — Ethernet cabling, console access and PoE · 17 December 2026
+
+- **23:16–26:26 — Wired and wireless connections.** A phone can reach an access point over Wi-Fi while the access point connects to a switch over Ethernet. Ethernet can run over copper or optical fiber.
+- **1:23:22–1:28:22 — Straight-through and crossover cables.** A straight-through cable uses the same wiring standard at both ends. A traditional 10/100 Mbps crossover cable uses T568A at one end and T568B at the other. Auto-MDIX lets a port adapt to either cable.
+- **1:39:33–1:43:00 — Cable testing.** After crimping the connectors, check the pin mapping with a cable tester. On a straight-through cable, pin 1 connects to pin 1, pin 2 to pin 2, and so on through pin 8.
+- **1:51:22–1:53:55 — Power over Ethernet (PoE).** A PoE switch can carry data and supply power to a compatible IP phone, camera or wireless access point over one copper cable.
+
+### Packet Tracer practice · Console access and Ethernet · 1:47:55–1:50:56
+
+1. Add a laptop and a switch. Use the light blue console cable to connect the laptop’s RS-232 port to the switch’s Console port.
+2. Open **Desktop → Terminal**, accept the defaults and press Enter. The switch prompt is available before you assign an IP address.
+3. Add a copper straight-through cable between the laptop’s Ethernet port and a switch FastEthernet port. Disconnect only the Ethernet cable and press Enter in Terminal. The console still works because it uses a separate connection.

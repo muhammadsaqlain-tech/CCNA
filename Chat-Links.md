@@ -1,7 +1,7 @@
 # CCNA class chat links
 
 
-These links come from the original chat logs for Classes 1, 2, 3, 5, and 6. Each timestamp is measured from the start of the class recording.
+These links come from the original chat logs for Classes 1, 2, 3, 5, 6, 7, and 8. Each timestamp is measured from the start of the class recording.
 
 
 | Class | Chat timestamp | Link |
@@ -14,3 +14,7 @@ These links come from the original chat logs for Classes 1, 2, 3, 5, and 6. Each
 | 5 | 01:49:29 | [Technical Viewpoint — YouTube playlists](https://www.youtube.com/@technicalviewpoint1903/playlists) |
 | 6 | 00:23:13 | [Cisco lab downloads](https://www.netacad.com/resources/lab-downloads?courseLang=en-US) |
 | 6 | 00:24:54 | [Cisco Packet Tracer resources](https://www.netacad.com/resources/lab/cisco-packet-tracer-resources?courseLang=en-US) |
+| 7 | 00:08:41, 00:09:44 | [How to create a Cisco Networking Academy account](https://www.youtube.com/watch?v=GCdFpU89aGI) |
+| 7 | 00:15:32 | [Cisco Packet Tracer resources](https://www.netacad.com/resources/lab/cisco-packet-tracer-resources?courseLang=en-US) |
+| 7 | 01:35:01, 01:38:24 | [Technical Viewpoint — YouTube playlists](https://www.youtube.com/@technicalviewpoint1903/playlists) |
+| 8 | 01:08:39, 01:09:53 | [Course feedback form for enrolled students](https://www.metricsthatmatter.com/url/u.aspx?B87C35149245108371) |
