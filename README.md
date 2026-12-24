@@ -1,6 +1,6 @@
 # CCNA class notes
 
-The notes for Classes 1, 2, and 3 draw on the saved class chats. The Class 5 notes also draw on automatic captions. The notes for Classes 7 and 8 use the saved chats and automatic transcripts. Timestamps show elapsed time from the start of each recording.
+The notes for Classes 1, 2, and 3 draw on the saved class chats. The Class 5 notes also draw on automatic captions. The notes for Classes 7, 8, and 9 use the saved chats and automatic transcripts. Timestamps show elapsed time from the start of each recording.
 
 [Links shared in class chats](Chat-Links.md) · [Download the class recordings](https://github.com/muhammadsaqlain-tech/CCNA/releases/tag/classes-2026-12)
 
@@ -91,3 +91,17 @@ The prompt should now read `Branch-Backup#`. To keep the name after a restart, r
 1. Add a laptop and a switch. Use the light blue console cable to connect the laptop’s RS-232 port to the switch’s Console port.
 2. Open **Desktop → Terminal**, accept the defaults and press Enter. The switch prompt is available before you assign an IP address.
 3. Add a copper straight-through cable between the laptop’s Ethernet port and a switch FastEthernet port. Disconnect only the Ethernet cable and press Enter in Terminal. The console still works because it uses a separate connection.
+
+## Class 9 — Fiber optics and network topologies · 22 December 2026
+
+- **21:49–24:47 — Power over Ethernet.** A PoE switch can power an IP camera through its Ethernet cable. If the switch has no PoE ports, a compatible injector can add power between the switch and the camera.
+- **30:03–35:26 — Optical fiber.** Fiber carries data as light. The glass strand cannot deliver electrical power to the camera, so a fiber link needs a power source at the far end. Single-mode fiber suits long links between sites. Multimode fiber is common on shorter links inside buildings.
+- **41:57–42:53 — Network design.** Availability measures how much of the time a service is usable. Reliability describes how consistently it runs without failure. Scalability describes how well it handles growth.
+- **1:24:33–1:31:16 — LAN topologies.** A bus shares a backbone, a ring forms a loop, and a star connects devices to a central switch. In a star, losing one PC’s cable isolates that PC. Losing the central switch affects every PC connected to it.
+- **1:33:45–1:38:13 — WAN topologies.** A point-to-point link joins two sites. In a hub-and-spoke network, branches communicate through a central site. A full mesh gives every pair of sites a direct link.
+
+### Worked example · Connecting four offices
+
+1. Draw a head office and three branches. Connect each branch to the head office. This hub-and-spoke design needs **3 links**.
+2. Add a link between each pair of branches. The resulting full mesh has **6 links** in total.
+3. Cross out the head office. In the first drawing, the branches lose their paths to one another. In the second, all three branches still have direct links to each other.
