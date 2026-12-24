@@ -1,6 +1,6 @@
 # CCNA class notes
 
-The notes for Classes 1, 2, and 3 draw on the saved class chats. The Class 5 notes also draw on automatic captions. The notes for Classes 7, 8, and 9 use the saved chats and automatic transcripts. Timestamps show elapsed time from the start of each recording.
+The notes for Classes 1, 2, and 3 draw on the saved class chats. The Class 5 notes also draw on automatic captions. The notes for Classes 7, 8, 9, and 10 use the saved chats and automatic transcripts. Timestamps show elapsed time from the start of each recording.
 
 [Links shared in class chats](Chat-Links.md) · [Download the class recordings](https://github.com/muhammadsaqlain-tech/CCNA/releases/tag/classes-2026-12)
 
@@ -105,3 +105,25 @@ The prompt should now read `Branch-Backup#`. To keep the name after a restart, r
 1. Draw a head office and three branches. Connect each branch to the head office. This hub-and-spoke design needs **3 links**.
 2. Add a link between each pair of branches. The resulting full mesh has **6 links** in total.
 3. Cross out the head office. In the first drawing, the branches lose their paths to one another. In the second, all three branches still have direct links to each other.
+
+## Class 10 — OSI, TCP/IP and the transport layer · 24 December 2026
+
+- **26:29–30:18 — Models and protocols.** A reference model breaks communication into layers. A protocol defines the rules that devices follow when they exchange data. For example, HTTP defines how a web client requests a resource and how the server responds.
+- **42:12–42:38 — Mapping the layers.** The four-layer TCP/IP model groups several OSI layers together.
+
+| OSI layers | TCP/IP layer |
+| --- | --- |
+| 7 Application, 6 Presentation, 5 Session | Application |
+| 4 Transport | Transport |
+| 3 Network | Internet |
+| 2 Data Link, 1 Physical | Link |
+
+- **1:22:50–1:27:07 — Segmentation.** TCP divides an application’s byte stream into segments. IP carries each segment in a packet, and Ethernet carries the packet in a frame on the local link.
+- **1:28:13–1:34:23 — TCP and UDP.** TCP uses sequence numbers, acknowledgments and retransmissions to deliver bytes in order. UDP sends independent datagrams without setting up a connection. A live voice call can use UDP because a late audio sample may be useless by the time it arrives.
+- **1:35:25–1:35:53 — TCP handshake.** The client sends `SYN`, the server replies with `SYN-ACK`, and the client sends `ACK`. The connection is now established.
+
+### Packet Tracer practice · Read a ping at three layers · 45:39–46:36
+
+1. Connect two PCs to the same switch. Assign them 192.168.1.10/24 and 192.168.1.11/24.
+2. Select **Simulation** mode and filter for ARP and ICMP. On the first PC, run `ping 192.168.1.11`. Step through any ARP exchange, then open the ICMP echo request.
+3. In **OSI Model**, look for the destination IP address at Layer 3, the second PC’s MAC address at Layer 2 and the outgoing interface at Layer 1. ICMP runs directly over IP, so this ping has no TCP or UDP port numbers.
