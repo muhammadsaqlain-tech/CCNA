@@ -1,6 +1,6 @@
 # CCNA class notes
 
-The notes for Classes 1, 2, and 3 draw on the saved class chats. The Class 5 notes also draw on automatic captions. The notes for Classes 7, 8, 9, and 10 use the saved chats and automatic transcripts. Timestamps show elapsed time from the start of each recording.
+The notes for Classes 1, 2, and 3 draw on the saved class chats. The Class 5 notes also draw on automatic captions. The notes for Classes 7, 8, 9, 10, and 11 use the saved chats and automatic transcripts. Timestamps show elapsed time from the start of each recording.
 
 [Links shared in class chats](Chat-Links.md) · [Download the class recordings](https://github.com/muhammadsaqlain-tech/CCNA/releases/tag/classes-2026-12)
 
@@ -127,3 +127,21 @@ The prompt should now read `Branch-Backup#`. To keep the name after a restart, r
 1. Connect two PCs to the same switch. Assign them 192.168.1.10/24 and 192.168.1.11/24.
 2. Select **Simulation** mode and filter for ARP and ICMP. On the first PC, run `ping 192.168.1.11`. Step through any ARP exchange, then open the ICMP echo request.
 3. In **OSI Model**, look for the destination IP address at Layer 3, the second PC’s MAC address at Layer 2 and the outgoing interface at Layer 1. ICMP runs directly over IP, so this ping has no TCP or UDP port numbers.
+
+## Class 11 — Encapsulation, ports and sockets · 29 December 2026
+
+- **11:32–15:47 — Encapsulation.** TCP adds a header to application data to form a segment. IP wraps the segment in a packet. Ethernet adds a header and trailer to form a frame, which travels over the link as bits. The receiver removes these layers in reverse order.
+- **21:41–24:14 — TCP and UDP.** TCP uses sequence numbers and acknowledgments to track delivery and retransmit missing data. Its header is at least 20 bytes. UDP has an 8-byte header and leaves any recovery of lost data to the application.
+- **29:08–32:32 — Three kinds of addresses.** The destination MAC address identifies the next receiver on the local Ethernet link. The destination IP address identifies the host the packet is headed to. The destination port helps that host deliver the data to the right application.
+- **29:49 — Class resource.** A student shared a [Google Drive folder of earlier recordings](https://drive.google.com/drive/folders/1lovn3k_KmjNd_abIck12gRnjdeKhMBf5?usp=sharing). The chat says the 3 December recording is missing.
+
+### Worked example · How does a reply reach the right connection?
+
+**1:18:49 and 1:24:32–1:25:11** — A student asked whether browser tabs using the same server share a socket. Suppose one laptop opens two TCP connections to the same HTTPS server.
+
+| Connection | Client IP and port | Server IP and port |
+| --- | --- | --- |
+| A | `192.0.2.10:50964` | `198.51.100.20:443` |
+| B | `192.0.2.10:50965` | `198.51.100.20:443` |
+
+For a reply on connection A, the server sends from port **443** to port **50964**. A reply on B goes to **50965**. The operating system uses both IP addresses and both port numbers to identify each TCP connection. A browser can also reuse one connection across tabs, so counting tabs won’t tell you how many connections are open.

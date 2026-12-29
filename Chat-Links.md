@@ -1,7 +1,7 @@
 # CCNA class chat links
 
 
-These links come from the original chat logs for Classes 1, 2, 3, 5, 6, 7, 8, and 9. Each timestamp is measured from the start of the class recording.
+These links come from the original chat logs for Classes 1, 2, 3, 5, 6, 7, 8, 9, and 11. Each timestamp is measured from the start of the class recording.
 
 
 | Class | Chat timestamp | Link |
@@ -20,3 +20,4 @@ These links come from the original chat logs for Classes 1, 2, 3, 5, 6, 7, 8, an
 | 8 | 01:08:39, 01:09:53 | [Course feedback form for enrolled students](https://www.metricsthatmatter.com/url/u.aspx?B87C35149245108371) |
 | 9 | 01:17:34 | [Wireless Network Watcher](https://www.nirsoft.net/utils/wireless_network_watcher.html) |
 | 9 | 01:21:21 | [Angry IP Scanner](https://angryip.org/) |
+| 11 | 00:29:49 | [Earlier CCNA recordings on Google Drive (3 December missing per chat)](https://drive.google.com/drive/folders/1lovn3k_KmjNd_abIck12gRnjdeKhMBf5?usp=sharing) |
