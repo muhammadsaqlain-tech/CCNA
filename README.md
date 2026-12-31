@@ -1,6 +1,6 @@
 # CCNA class notes
 
-The notes for Classes 1, 2, and 3 draw on the saved class chats. The Class 5 notes also draw on automatic captions. The notes for Classes 7, 8, 9, 10, and 11 use the saved chats and automatic transcripts. Timestamps show elapsed time from the start of each recording.
+The notes for Classes 1, 2, and 3 draw on the saved class chats. The Class 5 notes also draw on automatic captions. The notes for Classes 7, 8, 9, 10, 11, and 12 use the saved chats and automatic transcripts. Timestamps show elapsed time from the start of each recording.
 
 [Links shared in class chats](Chat-Links.md) · [Download the class recordings](https://github.com/muhammadsaqlain-tech/CCNA/releases/tag/classes-2026-12)
 
@@ -145,3 +145,22 @@ The prompt should now read `Branch-Backup#`. To keep the name after a restart, r
 | B | `192.0.2.10:50965` | `198.51.100.20:443` |
 
 For a reply on connection A, the server sends from port **443** to port **50964**. A reply on B goes to **50965**. The operating system uses both IP addresses and both port numbers to identify each TCP connection. A browser can also reuse one connection across tabs, so counting tabs won’t tell you how many connections are open.
+
+## Class 12 — IP addressing, MAC addresses and DHCP · 31 December 2026
+
+- **23:31–25:15 — Network and host.** An IP prefix identifies the network. The remaining bits identify a host on that network. For example, with a /24 prefix, 192.168.0.2 and 192.168.0.3 share the first 24 bits.
+- **27:00–28:50 and 36:28–37:53 — Following a packet.** A ping tests whether a destination answers. A route trace shows the routers that respond along the way. Each router uses the destination IP address to choose the next hop.
+- **1:16:45–1:21:51 — Finding a MAC address.** On Windows, run `ipconfig /all` and look for **Physical Address** under the active adapter. An Ethernet MAC address normally has six pairs of hexadecimal digits. A vendor lookup can identify the organization assigned a prefix. A randomized Wi-Fi address may give no useful match.
+- **1:22:26–1:25:28 — Automatic configuration.** DHCP can lease an IPv4 address to a device and provide its subnet mask, default gateway and DNS servers.
+- **1:34:56–1:35:52 — The physical layer.** Copper carries electrical signals, fiber carries light and wireless networks use radio waves.
+
+### Worked example · Which address does the switch use?
+
+**1:29:00–1:32:27** — A laptop at `192.168.0.2/24` uses `192.168.0.1` as its default gateway.
+
+| Destination | Destination IP in the packet | Destination MAC in the first frame |
+| --- | --- | --- |
+| Printer on the same LAN | `192.168.0.3` | Printer’s MAC |
+| Server on another network | `203.0.113.10` | Gateway’s LAN MAC |
+
+The switch looks up the frame’s destination MAC in its table. For the remote server, the gateway receives the frame, checks the packet’s destination IP and builds a new frame for the next link.

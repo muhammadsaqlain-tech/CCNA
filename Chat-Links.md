@@ -1,7 +1,7 @@
 # CCNA class chat links
 
 
-These links come from the original chat logs for Classes 1, 2, 3, 5, 6, 7, 8, 9, and 11. Each timestamp is measured from the start of the class recording.
+These links come from the original chat logs for Classes 1, 2, 3, 5, 6, 7, 8, 9, 11, and 12. Each timestamp is measured from the start of the class recording.
 
 
 | Class | Chat timestamp | Link |
@@ -21,3 +21,6 @@ These links come from the original chat logs for Classes 1, 2, 3, 5, 6, 7, 8, 9,
 | 9 | 01:17:34 | [Wireless Network Watcher](https://www.nirsoft.net/utils/wireless_network_watcher.html) |
 | 9 | 01:21:21 | [Angry IP Scanner](https://angryip.org/) |
 | 11 | 00:29:49 | [Earlier CCNA recordings on Google Drive (3 December missing per chat)](https://drive.google.com/drive/folders/1lovn3k_KmjNd_abIck12gRnjdeKhMBf5?usp=sharing) |
+| 12 | 01:20:17 | [MAC address lookup and vendor finder](https://macvendors.com/) |
+
+Class 12 also included tracking links during a classroom demonstration. Those links are omitted from this list and the downloadable chat.
